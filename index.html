@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--
+  合规说明（模板占位，可按需删除本段注释）：
+  1. 本页为演示宣传落地页，未使用官方商标、Logo、应用商店截图或剧集封面截图。
+  2. 页面不出现用户规模、评分、收益、排名等未经核实的具体数字。
+  3. 下载按钮、二维码、应用商店地址均为占位，未填写真实外链。
+  4. 标注“【可替换素材】”的位置可后续替换为自有授权图片。
+-->
+<title>红果免费短剧 · 宣传落地页（演示模板）</title>
+<style>
+  :root{
+    --bg:#fff7f5; --card:#ffffff; --ink:#2b211f; --sub:#7a6a65; --line:#f3ddd8;
+    --brand:#e2483d; --brand-dark:#c6352b; --brand-soft:#fde9e6;
+    --accent:#ff8a5c; --text-on-brand:#ffffff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.6;
+  }
+  .container{max-width:1080px;margin:0 auto;padding:0 20px}
+  section{padding:56px 0}
+
+  /* ===== 首屏 ===== */
+  .hero{
+    background:linear-gradient(135deg,var(--brand) 0%,var(--accent) 100%);
+    color:var(--text-on-brand);padding:72px 0 64px;
+  }
+  .hero-inner{max-width:1080px;margin:0 auto;padding:0 20px;display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+  .badge{
+    display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);
+    border-radius:999px;padding:6px 14px;font-size:14px;
+  }
+  .hero h1{font-size:34px;line-height:1.25;font-weight:800;max-width:640px}
+  .hero .slogan{font-size:17px;opacity:.92;max-width:560px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:8px}
+  .btn{
+    display:inline-block;border:none;cursor:pointer;font-size:16px;font-weight:700;
+    border-radius:12px;padding:14px 28px;transition:transform .15s ease,background .15s ease;
+  }
+  .btn-primary{background:#fff;color:var(--brand-dark)}
+  .btn-primary:hover{transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+  .hero-note{font-size:13px;opacity:.85}
+  /* 【可替换素材】首屏品牌图：当前为右侧纯色占位块，可替换为自有授权的 App 图标或插画 */
+  .hero-media{
+    margin-top:24px;width:100%;max-width:320px;height:180px;border-radius:18px;
+    background:rgba(255,255,255,.16);border:1px dashed rgba(255,255,255,.4);
+    display:flex;align-items:center;justify-content:center;font-size:14px;opacity:.9;
+  }
+
+  /* ===== 通用板块标题 ===== */
+  .section-head{text-align:center;margin-bottom:32px}
+  .section-head h2{font-size:26px;font-weight:800}
+  .section-head p{color:var(--sub);margin-top:8px;font-size:15px}
+
+  /* ===== 卖点卡片 ===== */
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+  .feature{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;
+    box-shadow:0 1px 4px rgba(198,53,43,.08);
+  }
+  .feature .icon{
+    width:46px;height:46px;border-radius:12px;background:var(--brand-soft);color:var(--brand);
+    display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:14px;
+  }
+  .feature h3{font-size:17px;margin-bottom:8px}
+  .feature p{font-size:14px;color:var(--sub)}
+
+  /* ===== 分类卡片（纯文字 + 纯色块，无封面截图） ===== */
+  .categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+  .cat{
+    border-radius:16px;padding:28px 18px;color:#fff;font-weight:700;font-size:17px;text-align:center;
+    display:flex;flex-direction:column;gap:8px;min-height:120px;justify-content:center;
+  }
+  .cat small{font-weight:400;font-size:12.5px;opacity:.9}
+  .cat.c1{background:#e2483d}
+  .cat.c2{background:#f2794f}
+  .cat.c3{background:#e86a9b}
+  .cat.c4{background:#5b6fb0}
+  .cat.c5{background:#7a9a5b}
+  .cat.c6{background:#8a6bb0}
+  /* 【可替换素材】分类封面：当前为纯色色块，如需配图请使用自有或已授权图片，勿使用官方剧集截图 */
+
+  /* ===== 结尾下载引导 ===== */
+  .cta{
+    background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+    color:#fff;border-radius:22px;padding:48px 24px;text-align:center;
+  }
+  .cta h2{font-size:26px;font-weight:800;margin-bottom:10px}
+  .cta p{opacity:.92;margin-bottom:22px;font-size:15px}
+  .cta .btn-primary{background:#fff;color:var(--brand-dark)}
+  .cta-note{font-size:13px;opacity:.85;margin-top:14px}
+
+  footer{padding:28px 20px;text-align:center;color:var(--sub);font-size:12.5px;line-height:1.8}
+
+  @media (max-width:640px){
+    .hero h1{font-size:27px}
+    section{padding:40px 0}
+    .hero{padding:52px 0 44px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== 首屏：标题 + 主张 + 占位下载按钮 ===== -->
+<header class="hero">
+  <div class="hero-inner">
+    <span class="badge">免费短剧 · 碎片时间追剧</span>
+    <h1>打开就能刷，碎片时间追一部好短剧</h1>
+    <p class="slogan">都市、逆袭、甜宠、悬疑、家庭等多种题材随心切换，单集短小、操作简单，通勤、午休、睡前都能看。</p>
+    <div class="hero-actions">
+      <button class="btn btn-primary" id="downloadBtn" type="button">免费下载 App</button>
+      <span class="hero-note">下载链接、二维码、商店地址待补充（当前为占位按钮）</span>
+    </div>
+    <!-- 【可替换素材】首屏品牌展示位：替换为自有授权图标/插画；此处仅为纯色占位 -->
+    <div class="hero-media">品牌图 / App 图标占位区</div>
+  </div>
+</header>
+
+<!-- ===== 卖点板块 ===== -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <h2>为什么选择这款短剧 App</h2>
+      <p>围绕观看成本、题材选择、更新节奏与上手体验设计</p>
+    </div>
+    <div class="features">
+      <div class="feature">
+        <div class="icon">🎬</div>
+        <h3>免费观看</h3>
+        <p>剧集可免费播放，无需提前付费订阅；具体权益以 App 内实际说明为准。</p>
+      </div>
+      <div class="feature">
+        <div class="icon">📚</div>
+        <h3>题材丰富</h3>
+        <p>覆盖都市、逆袭、甜宠、悬疑、家庭等多种类型，不同喜好都能找到对应内容。</p>
+      </div>
+      <div class="feature">
+        <div class="icon">🔔</div>
+        <h3>更新及时</h3>
+        <p>新剧集与连载内容持续更新，已追的作品跟进不断档。</p>
+      </div>
+      <div class="feature">
+        <div class="icon">⏱️</div>
+        <h3>碎片时间观看</h3>
+        <p>单集时长较短，适合通勤路上、午休间隙、睡前休息等零散时段随时开看。</p>
+      </div>
+      <div class="feature">
+        <div class="icon">👆</div>
+        <h3>操作简单</h3>
+        <p>首页浏览分类、点击即可播放，界面流程直观，不熟悉手机操作也能快速上手。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 分类卡片：纯文字 + 纯色块 ===== -->
+<section style="padding-top:0">
+  <div class="container">
+    <div class="section-head">
+      <h2>热门题材分类</h2>
+      <p>以下为分类示意卡片，未使用任何剧集封面截图</p>
+    </div>
+    <div class="categories">
+      <div class="cat c1">都市生活<small>职场与身边故事</small></div>
+      <div class="cat c2">逆袭成长<small>困境翻盘与成长线</small></div>
+      <div class="cat c3">甜宠恋爱<small>轻松治愈情感故事</small></div>
+      <div class="cat c4">悬疑推理<small>案件悬念与反转</small></div>
+      <div class="cat c5">家庭伦理<small>亲情与日常关系</small></div>
+      <div class="cat c6">古装情感<small>古代背景言情故事</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 结尾下载引导区块 ===== -->
+<section>
+  <div class="container">
+    <div class="cta">
+      <h2>现在就下载，开始追你的第一部短剧</h2>
+      <p>选择感兴趣的题材，点开一集即可观看；按钮与下载渠道为演示占位。</p>
+      <button class="btn btn-primary" id="ctaBtn" type="button">立即免费下载</button>
+      <div class="cta-note">【占位】应用商店链接 / 二维码 / 下载页地址：待补充后替换按钮跳转目标</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  本页面为演示宣传模板，文案与图片均可替换；未使用官方商标、Logo 或剧集截图，<br>
+  未包含用户规模、评分、收益等未经核实的数据。正式上线前请核对应用商店素材授权与宣传文案合规性。
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  // 占位按钮：不跳转真实链接，仅提示待补充
+  var noteText = '下载渠道为占位：请补充应用商店链接、二维码或下载页地址后再上线。';
+  function bindPlaceholder(btnId){
+    var btn = document.getElementById(btnId);
+    if(!btn) return;
+    btn.addEventListener('click', function(){
+      // 简单内联提示，不发起任何网络请求
+      alert(noteText);
+    });
+  }
+  bindPlaceholder('downloadBtn');
+  bindPlaceholder('ctaBtn');
+})();
+</script>
+</body>
+</html>
